@@ -2,8 +2,8 @@
   "meta": {
     "sourceHash": "d5cc2de04d88",
     "ticks": 300,
-    "nodes": 2147,
-    "simulated": 2144,
+    "nodes": 2152,
+    "simulated": 2149,
     "isolated": 3,
     "extent": {
       "minX": -2035.8,
@@ -73,6 +73,11 @@
       "y": -247,
       "r": 14.6
     },
+    "new-haven-rtc": {
+      "x": 913.3,
+      "y": 212.1,
+      "r": 14.3
+    },
     "outback-therapeutic-expeditions": {
       "x": 456.4,
       "y": 277.3,
@@ -87,11 +92,6 @@
       "x": -212.9,
       "y": -39.6,
       "r": 14.4
-    },
-    "new-haven-rtc": {
-      "x": 913.3,
-      "y": 212.1,
-      "r": 14.3
     },
     "rocky-mountain-academy": {
       "x": -150.3,
@@ -203,6 +203,11 @@
       "y": 119.1,
       "r": 14.2
     },
+    "discovery-ranch": {
+      "x": 418.8,
+      "y": 263.9,
+      "r": 14.3
+    },
     "family-help-wellness": {
       "x": 706.1,
       "y": -312.5,
@@ -227,11 +232,6 @@
       "x": -153.8,
       "y": -34.4,
       "r": 14.2
-    },
-    "discovery-ranch": {
-      "x": 418.8,
-      "y": 263.9,
-      "r": 14.3
     },
     "phoenix-outdoor": {
       "x": 682,
@@ -328,6 +328,11 @@
       "y": 5.8,
       "r": 14.3
     },
+    "la-europa-academy": {
+      "x": 281.6,
+      "y": 117.7,
+      "r": 14.2
+    },
     "sedona-sky-academy": {
       "x": 476.4,
       "y": -242.3,
@@ -357,11 +362,6 @@
       "x": -289.5,
       "y": 492.9,
       "r": 14.3
-    },
-    "la-europa-academy": {
-      "x": 281.6,
-      "y": 117.7,
-      "r": 14.2
     },
     "pacific-quest": {
       "x": 264.2,
@@ -493,6 +493,11 @@
       "y": -440.7,
       "r": 15.1
     },
+    "turn-about-ranch": {
+      "x": 740.9,
+      "y": 295.2,
+      "r": 14.3
+    },
     "agape-boarding-school": {
       "x": -888.9,
       "y": -1409.9,
@@ -517,11 +522,6 @@
       "x": -484.9,
       "y": -122.6,
       "r": 15.3
-    },
-    "turn-about-ranch": {
-      "x": 740.9,
-      "y": 295.2,
-      "r": 14.3
     },
     "wilderness-quest": {
       "x": 78.4,
@@ -698,6 +698,11 @@
       "y": -483.7,
       "r": 14.1
     },
+    "kaizen-academy": {
+      "x": -585.3,
+      "y": 619,
+      "r": 14.2
+    },
     "lava-heights-academy": {
       "x": -613.5,
       "y": 100.4,
@@ -767,11 +772,6 @@
       "x": 610.9,
       "y": 172.2,
       "r": 14.6
-    },
-    "kaizen-academy": {
-      "x": -585.3,
-      "y": 619,
-      "r": 14.2
     },
     "kids-centers-of-america": {
       "x": -1220.6,
@@ -3113,6 +3113,11 @@
       "y": -1033.6,
       "r": 4
     },
+    "bridger-jensen": {
+      "x": 144.6,
+      "y": 416.8,
+      "r": 4
+    },
     "brighter-path-owens-cross-roads": {
       "x": -1123.9,
       "y": 112.9,
@@ -5033,11 +5038,6 @@
       "y": -155.9,
       "r": 13.6
     },
-    "bridger-jensen": {
-      "x": 144.6,
-      "y": 416.8,
-      "r": 4
-    },
     "brienne-stekly": {
       "x": 317.7,
       "y": 447.1,
@@ -6618,6 +6618,11 @@
       "y": 223.6,
       "r": 4
     },
+    "kris-kilpatrick": {
+      "x": 309.5,
+      "y": 457.2,
+      "r": 4
+    },
     "krissy-pozatek": {
       "x": 598.5,
       "y": 152.1,
@@ -6998,6 +7003,11 @@
       "y": 18.8,
       "r": 4
     },
+    "matthew-c-bartlett": {
+      "x": 965.2,
+      "y": 313.1,
+      "r": 4
+    },
     "matthew-dahlin": {
       "x": 520.9,
       "y": 343.1,
@@ -7021,6 +7031,11 @@
     "melanie-bosworth": {
       "x": 309.1,
       "y": 333,
+      "r": 4
+    },
+    "melissa-sprague": {
+      "x": 310.6,
+      "y": 44.7,
       "r": 4
     },
     "melissa-sutherland": {
@@ -7198,6 +7213,11 @@
       "y": 221.5,
       "r": 4
     },
+    "nicole-holley": {
+      "x": 726.7,
+      "y": 319.7,
+      "r": 4
+    },
     "nicole-roma": {
       "x": 649.2,
       "y": 486.6,
@@ -7216,6 +7236,11 @@
     "nikole-brown": {
       "x": -376.8,
       "y": 46.5,
+      "r": 4
+    },
+    "nora-urbanelli": {
+      "x": 636.4,
+      "y": 173.9,
       "r": 4
     },
     "norm-thibault": {
