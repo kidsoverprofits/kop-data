@@ -9,6 +9,9 @@
    "withYears": 516,
    "withDeaths": 39,
    "adult": 16,
+   "natsap": 258,
+   "natsapCurrent": 52,
+   "natsapFormer": 138,
    "rebranded": 234,
    "profileEdges": 1957,
    "staffMovementEdges": 8,
@@ -451,6 +454,8 @@
     "y": -4.81
    },
    "years": "1971-2026",
+   "natsapStatus": "former",
+   "natsapNote": "member from 1999, last listed 2011-12",
    "otherNames": [
     "PCS",
     "UHS of Provo Canyon dba Provo Campus"
@@ -485,7 +490,9 @@
     "x": 454.63,
     "y": 196.57
    },
-   "years": "2000-2023"
+   "years": "2000-2023",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2002, last listed 2020-21"
   },
   {
    "id": "teen-challenge",
@@ -547,7 +554,9 @@
     "y": 136.38
    },
    "years": "1989-2011",
-   "deaths": 1
+   "deaths": 1,
+   "natsapStatus": "former",
+   "natsapNote": "member from 1999, last listed 2010"
   },
   {
    "id": "correctional-services-corporation",
@@ -612,7 +621,9 @@
     "x": 376.74,
     "y": -513.35
    },
-   "years": "from 2014"
+   "years": "from 2014",
+   "natsapStatus": "current",
+   "natsapNote": "member since 1999; still listed on natsap.org in September 2026"
   },
   {
    "id": "three-springs-inc",
@@ -685,7 +696,7 @@
    "regions": [
     "FHW"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 36921,
    "degree": 43,
    "degreeByCategory": {
@@ -702,7 +713,9 @@
     "y": -467.81
    },
    "years": "2011-2025",
-   "deaths": 2
+   "deaths": 2,
+   "natsapStatus": "former",
+   "natsapNote": "member from 2017, last listed 2020-21"
   },
   {
    "id": "new-haven-rtc",
@@ -733,6 +746,8 @@
     "y": 95.54
    },
    "years": "from 1995",
+   "natsapStatus": "current",
+   "natsapNote": "member since 1999; still listed on natsap.org in September 2026",
    "otherNames": [
     "New Haven"
    ]
@@ -766,7 +781,9 @@
     "x": 292.74,
     "y": 66.3
    },
-   "years": "2001-2023"
+   "years": "2001-2023",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2002, last listed 2020-21"
   },
   {
    "id": "solstice-west",
@@ -794,7 +811,9 @@
     "x": 312.14,
     "y": -517.59
    },
-   "years": "from 2008"
+   "years": "from 2008",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2009, last listed 2020-21"
   },
   {
    "id": "boulder-creek-academy",
@@ -825,7 +844,9 @@
     "x": -401.69,
     "y": -250.03
    },
-   "years": "1993-2022"
+   "years": "1993-2022",
+   "natsapStatus": "former",
+   "natsapNote": "member from 1999, last listed 2020-21"
   },
   {
    "id": "rocky-mountain-academy",
@@ -857,7 +878,9 @@
     "y": -244.37
    },
    "years": "1982-2005",
-   "deaths": 1
+   "deaths": 1,
+   "natsapStatus": "former",
+   "natsapNote": "member from 2001, last listed 2004"
   },
   {
    "id": "universal-health-services",
@@ -944,7 +967,9 @@
     "x": 912.94,
     "y": -285.84
    },
-   "years": "1994-2014"
+   "years": "1994-2014",
+   "natsapStatus": "current",
+   "natsapNote": "member since 1999; still listed on natsap.org in September 2026"
   },
   {
    "id": "second-nature-wilderness-program",
@@ -956,7 +981,7 @@
    "regions": [
     "Aspiro"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 0,
    "degree": 32,
    "degreeByCategory": {
@@ -974,6 +999,7 @@
     "y": 459.72
    },
    "years": "from 1998",
+   "natsapStatus": "current",
    "otherNames": [
     "Second Nature Therapeutic Program"
    ]
@@ -1036,7 +1062,9 @@
     "x": 319.44,
     "y": -497.57
    },
-   "years": "from 2008"
+   "years": "from 2008",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2009, last listed 2020-21"
   },
   {
    "id": "natsap",
@@ -1092,7 +1120,9 @@
     "x": 882.23,
     "y": -210.6
    },
-   "years": "1996-2011"
+   "years": "1996-2011",
+   "natsapStatus": "former",
+   "natsapNote": "member from 1999, last listed 2011"
   },
   {
    "id": "the-oakley-school",
@@ -1123,7 +1153,9 @@
     "x": 425.5,
     "y": 41.24
    },
-   "years": "1998-2017"
+   "years": "1998-2017",
+   "natsapStatus": "former",
+   "natsapNote": "member from 1999, last listed 2016-17"
   },
   {
    "id": "magnolia-mill-school",
@@ -1181,6 +1213,8 @@
     "y": 131.8
    },
    "years": "from 1993",
+   "natsapStatus": "current",
+   "natsapNote": "member since 1999; still listed on natsap.org in September 2026",
    "otherNames": [
     "RedCliff Ascent Wilderness Program"
    ]
@@ -1214,7 +1248,9 @@
     "x": 288.04,
     "y": -402.42
    },
-   "years": "2008-2023"
+   "years": "2008-2023",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2008, last listed 2016-17"
   },
   {
    "id": "academy-at-swift-river",
@@ -1244,7 +1280,9 @@
     "x": 882.06,
     "y": -248.56
    },
-   "years": "1997-2013"
+   "years": "1997-2013",
+   "natsapStatus": "former",
+   "natsapNote": "member from 1999, last listed 2012-13"
   },
   {
    "id": "aspen-ranch",
@@ -1273,7 +1311,9 @@
     "x": 159.18,
     "y": 396.14
    },
-   "years": "1995-2011"
+   "years": "1995-2011",
+   "natsapStatus": "former",
+   "natsapNote": "member from 1999, last listed 2011"
   },
   {
    "id": "mount-bachelor-academy",
@@ -1304,7 +1344,9 @@
     "y": 150.13
    },
    "years": "1998-2009",
-   "deaths": 1
+   "deaths": 1,
+   "natsapStatus": "former",
+   "natsapNote": "member from 1999, last listed 2009"
   },
   {
    "id": "northwest-academy",
@@ -1335,7 +1377,9 @@
     "x": -389.01,
     "y": -241.09
    },
-   "years": "1994-2018"
+   "years": "1994-2018",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2001, last listed 2016-17"
   },
   {
    "id": "aspiro-wilderness-adventure-therapy",
@@ -1447,7 +1491,7 @@
    "regions": [
     "Embark"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 25020,
    "degree": 27,
    "degreeByCategory": {
@@ -1463,7 +1507,9 @@
     "x": 851.11,
     "y": 240.98
    },
-   "years": "from 2022"
+   "years": "from 2022",
+   "natsapStatus": "current",
+   "natsapNote": "listed on natsap.org in September 2026"
   },
   {
    "id": "discovery-ranch",
@@ -1494,6 +1540,8 @@
    },
    "years": "from 2005",
    "deaths": 1,
+   "natsapStatus": "current",
+   "natsapNote": "member since 2005; still listed on natsap.org in September 2026",
    "otherNames": [
     "Discovery Ranch Academy",
     "Discovery Ranch for Boys",
@@ -1542,7 +1590,7 @@
    "regions": [
     "Wilderness"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 28749,
    "degree": 25,
    "degreeByCategory": {
@@ -1559,7 +1607,9 @@
     "x": 856.88,
     "y": -302.35
    },
-   "years": "from 2014"
+   "years": "from 2014",
+   "natsapStatus": "current",
+   "natsapNote": "member since 2010; still listed on natsap.org in September 2026"
   },
   {
    "id": "ascent-wilderness-therapy",
@@ -1590,6 +1640,7 @@
     "y": -17.48
    },
    "years": "1994-2010",
+   "natsapStatus": "current",
    "otherNames": [
     "Caribou Ridge Intervention"
    ]
@@ -1621,7 +1672,9 @@
     "x": -288.55,
     "y": 465.55
    },
-   "years": "from 2002"
+   "years": "from 2002",
+   "natsapStatus": "current",
+   "natsapNote": "member since 2004; still listed on natsap.org in September 2026"
   },
   {
    "id": "cedu-high-school",
@@ -1650,7 +1703,9 @@
     "x": -339.01,
     "y": -224.35
    },
-   "years": "1967-2005"
+   "years": "1967-2005",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2003, last listed 2004"
   },
   {
    "id": "phoenix-outdoor",
@@ -1680,7 +1735,9 @@
     "x": 472,
     "y": 149.85
    },
-   "years": "from 2005"
+   "years": "from 2005",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2010, last listed 2011"
   },
   {
    "id": "cross-creek-manor-for-girls",
@@ -1772,6 +1829,8 @@
    },
    "years": "2008-2024",
    "deaths": 2,
+   "natsapStatus": "former",
+   "natsapNote": "member from 2009, last listed 2020-21",
    "otherNames": [
     "Trails Academy",
     "The Academy at Trails"
@@ -1892,7 +1951,8 @@
     "x": -288.55,
     "y": 475.51
    },
-   "years": "from 1998"
+   "years": "from 1998",
+   "natsapStatus": "current"
   },
   {
    "id": "sunrise-rtc",
@@ -1924,6 +1984,8 @@
     "y": 95.32
    },
    "years": "from 2000",
+   "natsapStatus": "current",
+   "natsapNote": "member since 2006; still listed on natsap.org in September 2026",
    "formerNames": [
     "Sunrise Girl's Home"
    ],
@@ -1958,7 +2020,9 @@
     "x": -127.56,
     "y": -365.2
    },
-   "years": "from 1986"
+   "years": "from 1986",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2005, last listed 2011"
   },
   {
    "id": "lake-house-academy",
@@ -1970,7 +2034,7 @@
    "regions": [
     "Embark"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 28749,
    "degree": 21,
    "degreeByCategory": {
@@ -1986,7 +2050,9 @@
     "x": 872.44,
     "y": 42.6
    },
-   "years": "2010-2024"
+   "years": "2010-2024",
+   "natsapStatus": "former",
+   "natsapNote": "listed 2020-21"
   },
   {
    "id": "passages-to-recovery",
@@ -2015,7 +2081,9 @@
     "x": 926.18,
     "y": -267.17
    },
-   "years": "2000-2011"
+   "years": "2000-2011",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2002, last listed 2011"
   },
   {
    "id": "solstice-east",
@@ -2076,7 +2144,9 @@
     "y": -289.34
    },
    "years": "1999-2019",
-   "deaths": 3
+   "deaths": 3,
+   "natsapStatus": "former",
+   "natsapNote": "member from 2000, last listed 2016-17"
   },
   {
    "id": "silverado-academy",
@@ -2135,7 +2205,9 @@
     "y": 366.84
    },
    "years": "1964-2025",
-   "deaths": 1
+   "deaths": 1,
+   "natsapStatus": "former",
+   "natsapNote": "member from 2003, last listed 2020-21"
   },
   {
    "id": "youth-care-of-utah",
@@ -2165,6 +2237,7 @@
     "y": -285.27
    },
    "years": "from 1989",
+   "natsapStatus": "current",
    "otherNames": [
     "Youth Care"
    ]
@@ -2198,7 +2271,9 @@
     "x": -622.75,
     "y": 45.93
    },
-   "years": "2001-2021"
+   "years": "2001-2021",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2002, last listed 2016-17"
   },
   {
    "id": "evoke-entrada",
@@ -2225,7 +2300,9 @@
     "x": -251.9,
     "y": 590.28
    },
-   "years": "2015-2014"
+   "years": "2015-2014",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2005, last listed 2020-21"
   },
   {
    "id": "hidden-lake-academy",
@@ -2256,7 +2333,9 @@
     "x": -187.92,
     "y": -266.94
    },
-   "years": "1994-2009"
+   "years": "1994-2009",
+   "natsapStatus": "former",
+   "natsapNote": "member from 1999, last listed 2009"
   },
   {
    "id": "la-europa-academy",
@@ -2285,7 +2364,9 @@
     "x": -749.41,
     "y": 263.66
    },
-   "years": "from 2005"
+   "years": "from 2005",
+   "natsapStatus": "current",
+   "natsapNote": "member since 2005; still listed on natsap.org in September 2026"
   },
   {
    "id": "sedona-sky-academy",
@@ -2313,7 +2394,9 @@
     "x": 490.89,
     "y": -80.16
    },
-   "years": "2014-2025"
+   "years": "2014-2025",
+   "natsapStatus": "former",
+   "natsapNote": "member from 1999, last listed 2020-21"
   },
   {
    "id": "the-ridge-new-hampshire",
@@ -2325,7 +2408,7 @@
    "regions": [
     "Altior"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 0,
    "degree": 19,
    "degreeByCategory": {
@@ -2342,6 +2425,8 @@
     "y": -151.26
    },
    "years": "from 2002",
+   "natsapStatus": "former",
+   "natsapNote": "listed as Shortridge Academy; member from 2003, last listed 2020-21",
    "otherNames": [
     "Ridge RTC – New Hampshire"
    ]
@@ -2412,7 +2497,7 @@
    "regions": [
     "Aspiro"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 25020,
    "degree": 18,
    "degreeByCategory": {
@@ -2428,7 +2513,9 @@
     "x": -256.99,
     "y": 411.87
    },
-   "years": "from 2006"
+   "years": "from 2006",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2007, last listed 2020-21"
   },
   {
    "id": "havenwood-academy",
@@ -2456,7 +2543,9 @@
     "x": -476.35,
     "y": 430.31
    },
-   "years": "from 2014"
+   "years": "from 2014",
+   "natsapStatus": "current",
+   "natsapNote": "member since 2016; still listed on natsap.org in September 2026"
   },
   {
    "id": "pacific-quest",
@@ -2468,7 +2557,7 @@
    "regions": [
     "Asst. (north)"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 28749,
    "degree": 18,
    "degreeByCategory": {
@@ -2483,7 +2572,9 @@
     "x": -407.79,
     "y": -21.1
    },
-   "years": "from 2010"
+   "years": "from 2010",
+   "natsapStatus": "current",
+   "natsapNote": "member since 2013; still listed on natsap.org in September 2026"
   },
   {
    "id": "carlbrook-school",
@@ -2572,6 +2663,8 @@
     "y": -610.19
    },
    "years": "from 1984",
+   "natsapStatus": "current",
+   "natsapNote": "member since 2001; still listed on natsap.org in September 2026",
    "otherNames": [
     "Heritage Community"
    ]
@@ -2586,7 +2679,7 @@
    "regions": [
     "Altior"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 25020,
    "degree": 17,
    "degreeByCategory": {
@@ -2605,7 +2698,9 @@
     "x": 383.24,
     "y": -154.66
    },
-   "years": "from 2002"
+   "years": "from 2002",
+   "natsapStatus": "former",
+   "natsapNote": "listed as Shortridge Academy; member from 2003, last listed 2020-21"
   },
   {
    "id": "spring-ridge-academy",
@@ -2636,7 +2731,9 @@
     "x": -476.98,
     "y": 315.14
    },
-   "years": "1996-2023"
+   "years": "1996-2023",
+   "natsapStatus": "former",
+   "natsapNote": "member from 1999, last listed 2020-21"
   },
   {
    "id": "adirondack-leadership-expeditions",
@@ -2665,7 +2762,9 @@
     "x": 472.79,
     "y": 60.47
    },
-   "years": "2003-2013"
+   "years": "2003-2013",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2004, last listed 2012-13"
   },
   {
    "id": "alpine-academy",
@@ -2693,7 +2792,9 @@
     "x": 37.62,
     "y": -318.87
    },
-   "years": "from 2001"
+   "years": "from 2001",
+   "natsapStatus": "current",
+   "natsapNote": "member since 2001; still listed on natsap.org in September 2026"
   },
   {
    "id": "northstar-center",
@@ -2722,7 +2823,9 @@
     "x": 311.46,
     "y": 171.29
    },
-   "years": "1991-2011"
+   "years": "1991-2011",
+   "natsapStatus": "former",
+   "natsapNote": "member from 1999, last listed 2011"
   },
   {
    "id": "psychiatric-solutions-inc",
@@ -2790,7 +2893,7 @@
    "regions": [
     "FHW"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 25020,
    "degree": 15,
    "degreeByCategory": {
@@ -2806,7 +2909,9 @@
     "x": 289.4,
     "y": -482.58
    },
-   "years": "2016-2023"
+   "years": "2016-2023",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2017, last listed 2020-21"
   },
   {
    "id": "gateway-academy-rite-of-passage",
@@ -2818,7 +2923,7 @@
    "regions": [
     "Rite of Passage"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 25020,
    "degree": 15,
    "degreeByCategory": {
@@ -2835,6 +2940,8 @@
     "y": 79.65
    },
    "years": "from 2002",
+   "natsapStatus": "current",
+   "natsapNote": "member since 2002; still listed on natsap.org in September 2026",
    "otherNames": [
     "Gateway Academy, LLC – Draper"
    ]
@@ -2898,7 +3005,9 @@
     "x": 209.64,
     "y": -466.63
    },
-   "years": "from 2000"
+   "years": "from 2000",
+   "natsapStatus": "current",
+   "natsapNote": "member since 2000; still listed on natsap.org in September 2026"
   },
   {
    "id": "anasazi-foundation",
@@ -2926,7 +3035,9 @@
     "x": 24.83,
     "y": 536.88
    },
-   "years": "from 1988"
+   "years": "from 1988",
+   "natsapStatus": "current",
+   "natsapNote": "member since 2002; still listed on natsap.org in September 2026"
   },
   {
    "id": "aspen-institute-for-behavioral-assessment",
@@ -2956,7 +3067,9 @@
     "x": 879.23,
     "y": -306.65
    },
-   "years": "2007-2014"
+   "years": "2007-2014",
+   "natsapStatus": "current",
+   "natsapNote": "member since 2010; still listed on natsap.org in September 2026"
   },
   {
    "id": "cherokee-creek-boys-school",
@@ -2985,7 +3098,9 @@
     "x": -288.89,
     "y": 420.13
    },
-   "years": "from 2002"
+   "years": "from 2002",
+   "natsapStatus": "current",
+   "natsapNote": "member since 2009; still listed on natsap.org in September 2026"
   },
   {
    "id": "evolve-treatment-centers",
@@ -3023,7 +3138,7 @@
    "regions": [
     "Rite of Passage"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 26861,
    "degree": 14,
    "degreeByCategory": {
@@ -3040,7 +3155,9 @@
     "x": -707.89,
     "y": -59.11
    },
-   "years": "from 2003"
+   "years": "from 2003",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2008, last listed 2016-17"
   },
   {
    "id": "fulshear-treatment-to-transition",
@@ -3099,6 +3216,8 @@
     "y": 278.03
    },
    "years": "from 2003",
+   "natsapStatus": "current",
+   "natsapNote": "member since 2006; still listed on natsap.org in September 2026",
    "otherNames": [
     "CERTS – Moonridge Academy"
    ]
@@ -3113,7 +3232,7 @@
    "regions": [
     "Altior"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 29257,
    "degree": 14,
    "degreeByCategory": {
@@ -3128,7 +3247,9 @@
     "x": 414.02,
     "y": -47.69
    },
-   "years": "2006-2024"
+   "years": "2006-2024",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2006, last listed 2020-21"
   },
   {
    "id": "pine-ridge-academy",
@@ -3243,6 +3364,8 @@
     "y": -330.75
    },
    "years": "from 1989",
+   "natsapStatus": "former",
+   "natsapNote": "member from 1999, last listed 2016-17",
    "otherNames": [
     "Turn About Ranch – Lodge",
     "Turn About Ranch – Barn"
@@ -3363,6 +3486,8 @@
     "y": 287.14
    },
    "years": "from 2002",
+   "natsapStatus": "current",
+   "natsapNote": "member since 2005; still listed on natsap.org in September 2026",
    "otherNames": [
     "Kolob Canyon Residential Treatment Center",
     "CERTS – Kolob Canyon Residential Treatment Center"
@@ -3424,7 +3549,9 @@
     "x": -407.57,
     "y": -266.26
    },
-   "years": "1988-2013"
+   "years": "1988-2013",
+   "natsapStatus": "former",
+   "natsapNote": "member from 1999, last listed 2010"
   },
   {
    "id": "alldredge-wilderness-journey",
@@ -3452,7 +3579,9 @@
     "x": 20.59,
     "y": 473.07
    },
-   "years": "1999-2008"
+   "years": "1999-2008",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2001, last listed 2008"
   },
   {
    "id": "alternative-youth-adventures",
@@ -3513,7 +3642,9 @@
     "x": 342.74,
     "y": 98.43
    },
-   "years": "2004-2011"
+   "years": "2004-2011",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2006, last listed 2011"
   },
   {
    "id": "discovery-ranch-for-girls",
@@ -3525,7 +3656,7 @@
    "regions": [
     "Embark"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 28749,
    "degree": 12,
    "degreeByCategory": {
@@ -3542,7 +3673,9 @@
     "x": 834.6,
     "y": 196.23
    },
-   "years": "from 2013"
+   "years": "from 2013",
+   "natsapStatus": "former",
+   "natsapNote": "listed as Discovery Ranch for Girls; member from 2005, last listed 2020-21"
   },
   {
    "id": "evoke-cascades",
@@ -3570,7 +3703,9 @@
     "x": -272.03,
     "y": 591.75
    },
-   "years": "2015-2021"
+   "years": "2015-2021",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2006, last listed 2020-21"
   },
   {
    "id": "roots-transition",
@@ -3630,7 +3765,8 @@
     "x": -223.61,
     "y": 456.33
    },
-   "years": "from 1998"
+   "years": "from 1998",
+   "natsapStatus": "current"
   },
   {
    "id": "suws-idaho",
@@ -3689,7 +3825,9 @@
     "x": -646.79,
     "y": 29.42
    },
-   "years": "from 2006"
+   "years": "from 2006",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2006, last listed 2008"
   },
   {
    "id": "bluefire-wilderness-therapy",
@@ -3720,7 +3858,9 @@
     "x": 376.46,
     "y": -488.97
    },
-   "years": "from 2013"
+   "years": "from 2013",
+   "natsapStatus": "current",
+   "natsapNote": "member since 2014; still listed on natsap.org in September 2026"
   },
   {
    "id": "cascade-school",
@@ -3749,7 +3889,9 @@
     "x": -88.92,
     "y": -334.26
    },
-   "years": "1984-2003"
+   "years": "1984-2003",
+   "natsapStatus": "former",
+   "natsapNote": "member from 1999, last listed 2003"
   },
   {
    "id": "catherine-freer-wilderness-therapy",
@@ -3810,7 +3952,9 @@
     "x": 806.6,
     "y": 15.16
    },
-   "years": "from 1998"
+   "years": "from 1998",
+   "natsapStatus": "current",
+   "natsapNote": "member since 2000; still listed on natsap.org in September 2026"
   },
   {
    "id": "copper-canyon-academy",
@@ -3840,7 +3984,9 @@
     "x": 460.52,
     "y": -74.56
    },
-   "years": "1998-2014"
+   "years": "1998-2014",
+   "natsapStatus": "former",
+   "natsapNote": "member from 1999, last listed 2020-21"
   },
   {
    "id": "crc-health-group",
@@ -3881,7 +4027,7 @@
    "regions": [
     "Embark"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 27848,
    "degree": 11,
    "degreeByCategory": {
@@ -3897,7 +4043,9 @@
     "x": 896.2,
     "y": 21.16
    },
-   "years": "from 2021"
+   "years": "from 2021",
+   "natsapStatus": "former",
+   "natsapNote": "member from 1999, last listed 2020-21"
   },
   {
    "id": "greenbrier-academy",
@@ -3925,7 +4073,9 @@
     "x": 213.26,
     "y": 639.21
    },
-   "years": "2007-2023"
+   "years": "2007-2023",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2008, last listed 2020-21"
   },
   {
    "id": "king-george-school",
@@ -3955,7 +4105,9 @@
     "x": -312.54,
     "y": -219.37
    },
-   "years": "1998-2011"
+   "years": "1998-2011",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2001, last listed 2011"
   },
   {
    "id": "kissimmee-youth-academy",
@@ -4002,7 +4154,7 @@
    "regions": [
     "Rite of Passage"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 28749,
    "degree": 11,
    "degreeByCategory": {
@@ -4018,7 +4170,9 @@
     "x": -696.4,
     "y": -122.81
    },
-   "years": "2000-2017"
+   "years": "2000-2017",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2003, last listed 2016-17"
   },
   {
    "id": "mountain-springs-preparatory-academy",
@@ -4030,7 +4184,7 @@
    "regions": [
     "CERTS"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 43718,
    "degree": 11,
    "degreeByCategory": {
@@ -4047,7 +4201,9 @@
     "x": -733.74,
     "y": 237.98
    },
-   "years": "from 2004"
+   "years": "from 2004",
+   "natsapStatus": "former",
+   "natsapNote": "listed as Academy at Cedar Mountain; member from 2003, last listed 2004"
   },
   {
    "id": "new-leaf-academy-of-north-carolina",
@@ -4076,7 +4232,9 @@
     "x": 429.97,
     "y": 104.71
    },
-   "years": "2010-2013"
+   "years": "2010-2013",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2011, last listed 2012-13"
   },
   {
    "id": "new-vision-wilderness",
@@ -4088,7 +4246,7 @@
    "regions": [
     "Embark"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 28749,
    "degree": 11,
    "degreeByCategory": {
@@ -4104,7 +4262,9 @@
     "x": 926.58,
     "y": 114.83
    },
-   "years": "from 2007"
+   "years": "from 2007",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2013, last listed 2020-21"
   },
   {
    "id": "tere-snodgrass",
@@ -4162,7 +4322,9 @@
     "x": -133.22,
     "y": -593.68
    },
-   "years": "2014-2025"
+   "years": "2014-2025",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2014, last listed 2020-21"
   },
   {
    "id": "whetstone-academy",
@@ -4174,7 +4336,7 @@
    "regions": [
     "Aspen"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 28749,
    "degree": 11,
    "degreeByCategory": {
@@ -4190,7 +4352,9 @@
     "x": 386.36,
     "y": 300.71
    },
-   "years": "from 2011"
+   "years": "from 2011",
+   "natsapStatus": "current",
+   "natsapNote": "member since 2018; still listed on natsap.org in September 2026"
   },
   {
    "id": "agape-baptist-academy",
@@ -4230,7 +4394,7 @@
    "regions": [
     "YSI"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 30940,
    "degree": 10,
    "degreeByCategory": {
@@ -4247,7 +4411,9 @@
     "x": -610.76,
     "y": -291.15
    },
-   "years": "2012-2021"
+   "years": "2012-2021",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2012, last listed 2020-21"
   },
   {
    "id": "brad-m-reedy",
@@ -4364,7 +4530,9 @@
     "y": 309.08
    },
    "years": "1996-2020",
-   "deaths": 1
+   "deaths": 1,
+   "natsapStatus": "former",
+   "natsapNote": "member from 1999, last listed 2016-17"
   },
   {
    "id": "david-lepere",
@@ -4475,7 +4643,9 @@
     "x": -749.41,
     "y": 300.26
    },
-   "years": "from 1989"
+   "years": "from 1989",
+   "natsapStatus": "current",
+   "natsapNote": "member since 2011; still listed on natsap.org in September 2026"
   },
   {
    "id": "lava-heights-academy",
@@ -4534,7 +4704,9 @@
     "x": -262.25,
     "y": -296.87
    },
-   "years": "1997-2021"
+   "years": "1997-2021",
+   "natsapStatus": "former",
+   "natsapNote": "member from 1999, last listed 2020-21"
   },
   {
    "id": "rebekah-home-for-girls",
@@ -4625,7 +4797,9 @@
     "x": 201.44,
     "y": -513.07
    },
-   "years": "from 1996"
+   "years": "from 1996",
+   "natsapStatus": "current",
+   "natsapNote": "member since 2000; still listed on natsap.org in September 2026"
   },
   {
    "id": "uinta-academy",
@@ -4655,6 +4829,8 @@
     "y": -305.41
    },
    "years": "from 2003",
+   "natsapStatus": "current",
+   "natsapNote": "member since 2004; still listed on natsap.org in September 2026",
    "otherNames": [
     "Uinta Academy RTC, LLC"
    ]
@@ -4712,7 +4888,9 @@
     "x": 630.67,
     "y": -88.08
    },
-   "years": "until 2008"
+   "years": "until 2008",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2006, last listed 2008"
   },
   {
    "id": "abundant-life-academy",
@@ -5122,6 +5300,8 @@
     "y": 83.66
    },
    "years": "from 2004",
+   "natsapStatus": "current",
+   "natsapNote": "member since 2004; still listed on natsap.org in September 2026",
    "otherNames": [
     "Telos Residential Treatment Center",
     "Telos Residential Treatment"
@@ -5166,7 +5346,7 @@
    "regions": [
     "WWASPS"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 25020,
    "degree": 8,
    "degreeByCategory": {
@@ -5181,6 +5361,8 @@
     "y": -664.5
    },
    "years": "from 1996",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2005, last listed 2010",
    "formerNames": [
     "Robert Louis Stevenson Youth Academy",
     "Mole Ole Ava"
@@ -5380,7 +5562,9 @@
     "x": -831.49,
     "y": 251.56
    },
-   "years": "2006-2024"
+   "years": "2006-2024",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2006, last listed 2020-21"
   },
   {
    "id": "ironwood-maine",
@@ -5580,7 +5764,9 @@
     "x": -258.06,
     "y": 528.11
    },
-   "years": "2002-2009"
+   "years": "2002-2009",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2004, last listed 2008"
   },
   {
    "id": "mark-wardle",
@@ -5695,7 +5881,9 @@
     "x": -262.47,
     "y": 465.55
    },
-   "years": "from 2002"
+   "years": "from 2002",
+   "natsapStatus": "current",
+   "natsapNote": "member since 2004; still listed on natsap.org in September 2026"
   },
   {
    "id": "second-nature-wilderness-family-therapy",
@@ -5838,7 +6026,9 @@
     "x": 437.49,
     "y": 259.31
    },
-   "years": "1990-2013"
+   "years": "1990-2013",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2017, last listed 2020-21"
   },
   {
    "id": "the-pinnacle-schools",
@@ -6129,7 +6319,9 @@
     "x": -420.64,
     "y": 371.08
    },
-   "years": "from 2005"
+   "years": "from 2005",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2006, last listed 2020-21"
   },
   {
    "id": "craig-rodabough",
@@ -6234,7 +6426,7 @@
    "regions": [
     "Embark"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 43637,
    "degree": 7,
    "degreeByCategory": {
@@ -6252,6 +6444,8 @@
     "y": 19.29
    },
    "years": "2012-2024",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2013, last listed 2020-21",
    "formerNames": [
     "New Vision West"
    ]
@@ -6282,7 +6476,9 @@
     "x": 818.81,
     "y": 224.52
    },
-   "years": "1989-2022"
+   "years": "1989-2022",
+   "natsapStatus": "current",
+   "natsapNote": "listed on natsap.org in September 2026"
   },
   {
    "id": "eckerd-connects",
@@ -6426,7 +6622,9 @@
     "y": -334.26
    },
    "years": "1984-2013",
-   "deaths": 1
+   "deaths": 1,
+   "natsapStatus": "former",
+   "natsapNote": "member from 1999, last listed 2012-13"
   },
   {
    "id": "gordon-l-day",
@@ -6484,7 +6682,9 @@
     "x": -617.55,
     "y": -261.57
    },
-   "years": "from 2004"
+   "years": "from 2004",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2006, last listed 2020-21"
   },
   {
    "id": "karr-farnsworth",
@@ -6729,7 +6929,7 @@
    "regions": [
     "FHW"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 28749,
    "degree": 7,
    "degreeByCategory": {
@@ -6746,7 +6946,9 @@
     "x": 246.13,
     "y": -512.33
    },
-   "years": "from 2015"
+   "years": "from 2015",
+   "natsapStatus": "current",
+   "natsapNote": "member since 2016; still listed on natsap.org in September 2026"
   },
   {
    "id": "sandhill-child-development-center",
@@ -6774,7 +6976,9 @@
     "x": 291.27,
     "y": -446.54
    },
-   "years": "from 2004"
+   "years": "from 2004",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2015, last listed 2016-17"
   },
   {
    "id": "scott-boice",
@@ -6860,7 +7064,9 @@
     "x": -256.99,
     "y": 512.9
    },
-   "years": "2003-2020"
+   "years": "2003-2020",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2003, last listed 2016-17"
   },
   {
    "id": "three-springs-paint-rock-valley",
@@ -7393,7 +7599,9 @@
     "x": -369.27,
     "y": 15.67
    },
-   "years": "1989-2009"
+   "years": "1989-2009",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2001, last listed 2009"
   },
   {
    "id": "cheryl-kehl",
@@ -7752,7 +7960,7 @@
    "regions": [
     "HOPE Group"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 25020,
    "degree": 6,
    "degreeByCategory": {
@@ -7768,7 +7976,9 @@
     "y": 430.31
    },
    "years": "2001-2014",
-   "deaths": 1
+   "deaths": 1,
+   "natsapStatus": "former",
+   "natsapNote": "listed as Integrity House; listed 2011-12"
   },
   {
    "id": "j-huffine",
@@ -8509,7 +8719,9 @@
     "x": -183.9,
     "y": 503.62
    },
-   "years": "2015-2021"
+   "years": "2015-2021",
+   "natsapStatus": "former",
+   "natsapNote": "listed as Second Nature Cascades; member from 1999, last listed 2014-15"
   },
   {
    "id": "sequel-tsi-north-carolina",
@@ -8523,7 +8735,7 @@
    "regions": [
     "Rite of Passage"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 0,
    "degree": 6,
    "degreeByCategory": {
@@ -8539,7 +8751,9 @@
     "x": -681.24,
     "y": 55.72
    },
-   "years": "1990-2010"
+   "years": "1990-2010",
+   "natsapStatus": "former",
+   "natsapNote": "listed 2001"
   },
   {
    "id": "shawn-farrell",
@@ -8978,6 +9192,8 @@
     "y": -219.31
    },
    "years": "from 2013",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2013, last listed 2020-21",
    "otherNames": [
     "Green Valley Academy"
    ]
@@ -9155,7 +9371,9 @@
     "x": 496.72,
     "y": -55.27
    },
-   "years": "1994-2025"
+   "years": "1994-2025",
+   "natsapStatus": "former",
+   "natsapNote": "member from 1999, last listed 2020-21"
   },
   {
    "id": "adam-ahquin",
@@ -9335,7 +9553,7 @@
    "regions": [
     "Rite of Passage"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 21775,
    "degree": 5,
    "degreeByCategory": {
@@ -9349,7 +9567,9 @@
     "x": -783.46,
     "y": -123.2
    },
-   "years": "from 2022"
+   "years": "from 2022",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2005, last listed 2007"
   },
   {
    "id": "brooksville-youth-academy",
@@ -9467,7 +9687,9 @@
     "x": -373.18,
     "y": -213.49
    },
-   "years": "1992-2005"
+   "years": "1992-2005",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2001, last listed 2004"
   },
   {
    "id": "challenger-foundation",
@@ -9784,6 +10006,8 @@
     "y": -306.09
    },
    "years": "2007",
+   "natsapStatus": "former",
+   "natsapNote": "listed as Eckerd Academy of the Blue Ridge; former member; member from 2008, last listed 2011",
    "otherNames": [
     "Eckerd Academy of the Blue Ridge",
     "Camp E-Ma-Laku"
@@ -9968,7 +10192,9 @@
     "x": 416.34,
     "y": 131.24
    },
-   "years": "1996-2008"
+   "years": "1996-2008",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2001, last listed 2008"
   },
   {
    "id": "forest-ridge-youth-services",
@@ -10833,7 +11059,9 @@
     "x": -604.99,
     "y": -41.46
    },
-   "years": "from 1961"
+   "years": "from 1961",
+   "natsapStatus": "current",
+   "natsapNote": "member since 2001; still listed on natsap.org in September 2026"
   },
   {
    "id": "mike-bulloch",
@@ -11088,7 +11316,9 @@
     "x": 298.51,
     "y": 223.1
    },
-   "years": "1997-2011"
+   "years": "1997-2011",
+   "natsapStatus": "former",
+   "natsapNote": "member from 1999, last listed 2012-13"
   },
   {
    "id": "northwoods-boarding-school",
@@ -11233,7 +11463,9 @@
     "x": 464.53,
     "y": 301.9
    },
-   "years": "from 1986"
+   "years": "from 1986",
+   "natsapStatus": "former",
+   "natsapNote": "member from 1999, last listed 2011-12"
   },
   {
    "id": "phillip-dr-phil-mcgraw",
@@ -11376,7 +11608,9 @@
     "x": 238.21,
     "y": -446.54
    },
-   "years": "until 2009"
+   "years": "until 2009",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2001, last listed 2009"
   },
   {
    "id": "rick-heizer",
@@ -11496,7 +11730,9 @@
     "x": -165.52,
     "y": 507.64
    },
-   "years": "2015-2014"
+   "years": "2015-2014",
+   "natsapStatus": "former",
+   "natsapNote": "listed as Second Nature Entrada; member from 2005, last listed 2014-15"
   },
   {
    "id": "sequel-tsi-tuskegee",
@@ -12870,6 +13106,8 @@
     "y": -416.22
    },
    "years": "from 2020",
+   "natsapStatus": "current",
+   "natsapNote": "listed on natsap.org in September 2026",
    "formerNames": [
     "Clear View"
    ],
@@ -15467,7 +15705,9 @@
     "x": -290.36,
     "y": -283.35
    },
-   "years": "2001-2008"
+   "years": "2001-2008",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2004, last listed 2008"
   },
   {
    "id": "newport-academy",
@@ -15656,7 +15896,9 @@
     "x": 834.6,
     "y": 210.26
    },
-   "years": "from 2006"
+   "years": "from 2006",
+   "natsapStatus": "current",
+   "natsapNote": "member since 2007; still listed on natsap.org in September 2026"
   },
   {
    "id": "palm-beach-youth-academy",
@@ -16050,7 +16292,7 @@
    "regions": [
     "Eckerd"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 25020,
    "degree": 4,
    "degreeByCategory": {
@@ -16066,7 +16308,9 @@
     "x": -127.56,
     "y": -343.7
    },
-   "years": "from 1986"
+   "years": "from 1986",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2005, last listed 2011"
   },
   {
    "id": "roloff-evangelistic-enterprises",
@@ -16175,7 +16419,9 @@
    "board": {
     "x": -565,
     "y": 44.86
-   }
+   },
+   "natsapStatus": "former",
+   "natsapNote": "member from 2006, last listed 2011-12"
   },
   {
    "id": "sarah-finney",
@@ -16392,7 +16638,7 @@
    "regions": [
     "HOPE Group"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 32074,
    "degree": 4,
    "degreeByCategory": {
@@ -16407,7 +16653,9 @@
    "board": {
     "x": -487.78,
     "y": 335.28
-   }
+   },
+   "natsapStatus": "former",
+   "natsapNote": "member from 2006, last listed 2007"
   },
   {
    "id": "steve-debois",
@@ -16873,7 +17121,7 @@
    "regions": [
     "UHS"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 25020,
    "degree": 4,
    "degreeByCategory": {
@@ -16888,7 +17136,9 @@
     "x": -627.56,
     "y": -41.46
    },
-   "years": "from 1961"
+   "years": "from 1961",
+   "natsapStatus": "current",
+   "natsapNote": "member since 2001; still listed on natsap.org in September 2026"
   },
   {
    "id": "westwood-program",
@@ -16900,7 +17150,7 @@
    "regions": [
     "UHS"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 25020,
    "degree": 4,
    "degreeByCategory": {
@@ -16915,7 +17165,9 @@
     "x": -628.3,
     "y": -21.61
    },
-   "years": "from 1961"
+   "years": "from 1961",
+   "natsapStatus": "current",
+   "natsapNote": "member since 2001; still listed on natsap.org in September 2026"
   },
   {
    "id": "willow-springs-center",
@@ -17050,7 +17302,9 @@
     "x": -759.93,
     "y": 239.17
    },
-   "years": "from 2004"
+   "years": "from 2004",
+   "natsapStatus": "former",
+   "natsapNote": "listed as Academy at Cedar Mountain; member from 2003, last listed 2004"
   },
   {
    "id": "adam-rainer",
@@ -17189,7 +17443,9 @@
     "y": 455.82
    },
    "years": "1999-2008",
-   "deaths": 1
+   "deaths": 1,
+   "natsapStatus": "former",
+   "natsapNote": "member from 2001, last listed 2008"
   },
   {
    "id": "amber-margolis",
@@ -17842,7 +18098,7 @@
    "regions": [
     "Asst. (north)"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 0,
    "degree": 3,
    "degreeByCategory": {
@@ -17858,7 +18114,9 @@
     "x": -289.74,
     "y": -136.84
    },
-   "years": "2010"
+   "years": "2010",
+   "natsapStatus": "former",
+   "natsapNote": "listed 2020-21"
   },
   {
    "id": "bill-henry",
@@ -18998,7 +19256,7 @@
    "regions": [
     "Asst. (north)"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 25020,
    "degree": 3,
    "degreeByCategory": {
@@ -19013,7 +19271,9 @@
     "x": -293.13,
     "y": -140.23
    },
-   "years": "until 2010"
+   "years": "until 2010",
+   "natsapStatus": "former",
+   "natsapNote": "listed as Cramer Creek School; member from 2009, last listed 2010"
   },
   {
    "id": "crisp-county-youth-development-center",
@@ -19932,7 +20192,9 @@
     "x": -237.75,
     "y": -293.19
    },
-   "years": "2007"
+   "years": "2007",
+   "natsapStatus": "former",
+   "natsapNote": "listed as Eckerd Academy of the Blue Ridge; former member; member from 2008, last listed 2011"
   },
   {
    "id": "eckerd-youth-challenge-program",
@@ -20013,7 +20275,9 @@
     "y": -46.1
    },
    "years": "1970-2011",
-   "deaths": 3
+   "deaths": 3,
+   "natsapStatus": "former",
+   "natsapNote": "member from 1999, last listed 2010"
   },
   {
    "id": "embark-at-hobble-creek",
@@ -23836,7 +24100,7 @@
    "regions": [
     "Unframed"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 0,
    "degree": 3,
    "degreeByCategory": {
@@ -23852,7 +24116,9 @@
     "x": -954.07,
     "y": -549.5
    },
-   "years": "from 2005"
+   "years": "from 2005",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2007, last listed 2020-21"
   },
   {
    "id": "nicole-prescott",
@@ -23907,7 +24173,9 @@
     "x": -420.64,
     "y": 385.9
    },
-   "years": "2015-2022"
+   "years": "2015-2022",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2014, last listed 2020-21"
   },
   {
    "id": "oasis-academy",
@@ -25150,7 +25418,7 @@
    "regions": [
     "Rite of Passage"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 21775,
    "degree": 3,
    "degreeByCategory": {
@@ -25164,7 +25432,9 @@
     "x": -773.96,
     "y": -10.63
    },
-   "years": "until 2022"
+   "years": "until 2022",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2005, last listed 2007"
   },
   {
    "id": "sequel-tsi-madison",
@@ -25371,7 +25641,9 @@
     "y": -85.08
    },
    "years": "2001-2003",
-   "deaths": 1
+   "deaths": 1,
+   "natsapStatus": "former",
+   "natsapNote": "listed 2004"
   },
   {
    "id": "social-learning-environments",
@@ -26036,7 +26308,7 @@
    "regions": [
     "Aspen"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 25020,
    "degree": 3,
    "degreeByCategory": {
@@ -26052,7 +26324,9 @@
     "x": 481.84,
     "y": 91.92
    },
-   "years": "from 2004"
+   "years": "from 2004",
+   "natsapStatus": "current",
+   "natsapNote": "member since 2004; still listed on natsap.org in September 2026"
   },
   {
    "id": "teresa-shinedling",
@@ -26207,7 +26481,7 @@
    "regions": [
     "Altior"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 25020,
    "degree": 3,
    "degreeByCategory": {
@@ -26221,7 +26495,9 @@
     "x": 521.84,
     "y": -40.28
    },
-   "years": "2004-2009"
+   "years": "2004-2009",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2006, last listed 2008"
   },
   {
    "id": "three-springs-duck-river",
@@ -26533,7 +26809,9 @@
     "x": -369.16,
     "y": -92.32
    },
-   "years": "from 2002"
+   "years": "from 2002",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2005, last listed 2020-21"
   },
   {
    "id": "us-youth-services",
@@ -26575,7 +26853,7 @@
    "regions": [
     "Aspen"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 75724,
    "degree": 3,
    "degreeByCategory": {
@@ -26590,7 +26868,9 @@
     "x": 505.6,
     "y": 265.92
    },
-   "years": "from 1986"
+   "years": "from 1986",
+   "natsapStatus": "former",
+   "natsapNote": "member from 1999, last listed 2011-12"
   },
   {
    "id": "virgil-miller-newton",
@@ -27009,7 +27289,7 @@
    "regions": [
     "Aspen"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 42497,
    "degree": 2,
    "degreeByCategory": {
@@ -27023,7 +27303,9 @@
     "x": 477.77,
     "y": 283.69
    },
-   "years": "until 1986"
+   "years": "until 1986",
+   "natsapStatus": "former",
+   "natsapNote": "member from 1999, last listed 2011-12"
   },
   {
    "id": "adam-tsapis",
@@ -28054,7 +28336,7 @@
    "regions": [
     "Altior"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 25020,
    "degree": 2,
    "degreeByCategory": {
@@ -28068,7 +28350,9 @@
     "x": 422.67,
     "y": -80.55
    },
-   "years": "2006-2007"
+   "years": "2006-2007",
+   "natsapStatus": "former",
+   "natsapNote": "listed 2007"
   },
   {
    "id": "aspen-youth-alternatives-of-south-carolina",
@@ -28633,7 +28917,7 @@
    "regions": [
     "CERTS"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 25020,
    "degree": 2,
    "degreeByCategory": {
@@ -28647,7 +28931,9 @@
     "x": -749.41,
     "y": 316.04
    },
-   "years": "from 1989"
+   "years": "from 1989",
+   "natsapStatus": "current",
+   "natsapNote": "member since 2011; still listed on natsap.org in September 2026"
   },
   {
    "id": "blackwater-stop-camp",
@@ -28728,7 +29014,9 @@
    "board": {
     "x": 99.67,
     "y": 401.97
-   }
+   },
+   "natsapStatus": "former",
+   "natsapNote": "member from 2003, last listed 2005"
   },
   {
    "id": "blue-ridge-school",
@@ -29723,7 +30011,7 @@
    "regions": [
     "Aspen"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 28749,
    "degree": 2,
    "degreeByCategory": {
@@ -29738,7 +30026,9 @@
     "x": 458.25,
     "y": 259.31
    },
-   "years": "2011-2025"
+   "years": "2011-2025",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2017, last listed 2020-21"
   },
   {
    "id": "camp-washington",
@@ -30205,7 +30495,7 @@
    "regions": [
     "Unframed"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 0,
    "degree": 2,
    "degreeByCategory": {
@@ -30220,7 +30510,9 @@
     "x": -957.46,
     "y": -546.1
    },
-   "years": "from 1976"
+   "years": "from 1976",
+   "natsapStatus": "current",
+   "natsapNote": "member since 2005; still listed on natsap.org in September 2026"
   },
   {
    "id": "chanute-transition-center",
@@ -30647,7 +30939,9 @@
     "x": 830.64,
     "y": 24.89
    },
-   "years": "from 1998"
+   "years": "from 1998",
+   "natsapStatus": "current",
+   "natsapNote": "member since 2000; still listed on natsap.org in September 2026"
   },
   {
    "id": "cindy-cox",
@@ -30762,7 +31056,9 @@
     "x": 318.87,
     "y": -415.43
    },
-   "years": "1996-2020"
+   "years": "1996-2020",
+   "natsapStatus": "current",
+   "natsapNote": "listed on natsap.org in September 2026"
   },
   {
    "id": "clint-firth",
@@ -30977,7 +31273,7 @@
    "regions": [
     "Asst. (south)"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 28749,
    "degree": 2,
    "degreeByCategory": {
@@ -30992,7 +31288,9 @@
     "x": 50.18,
     "y": 452.77
    },
-   "years": "from 2012"
+   "years": "from 2012",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2014, last listed 2020-21"
   },
   {
    "id": "corey-may",
@@ -31074,7 +31372,9 @@
     "x": -78.4,
     "y": -320
    },
-   "years": "1997-2004"
+   "years": "1997-2004",
+   "natsapStatus": "former",
+   "natsapNote": "member from 1999, last listed 2003"
   },
   {
    "id": "cross-christian-academy",
@@ -33195,7 +33495,9 @@
     "x": -726.61,
     "y": -599.5
    },
-   "years": "from 1995"
+   "years": "from 1995",
+   "natsapStatus": "current",
+   "natsapNote": "member since 2005; still listed on natsap.org in September 2026"
   },
   {
    "id": "evangeline-christian-academy",
@@ -33207,7 +33509,7 @@
    "regions": [
     "Teen Challenge"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 30100,
    "degree": 2,
    "degreeByCategory": {
@@ -33221,7 +33523,9 @@
     "x": -726.61,
     "y": -614.1
    },
-   "years": "until 1995"
+   "years": "until 1995",
+   "natsapStatus": "current",
+   "natsapNote": "member since 2005; still listed on natsap.org in September 2026"
   },
   {
    "id": "everglades-academy",
@@ -33780,7 +34084,7 @@
    "regions": [
     "Aspen"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 28749,
    "degree": 2,
    "degreeByCategory": {
@@ -33794,7 +34098,9 @@
    "board": {
     "x": 481.73,
     "y": 262.7
-   }
+   },
+   "natsapStatus": "former",
+   "natsapNote": "listed as Gray Wolf Ranch; member from 2000, last listed 2015-16"
   },
   {
    "id": "greg-lindsey",
@@ -41570,7 +41876,7 @@
    "regions": [
     "Eckerd"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 35224,
    "degree": 2,
    "degreeByCategory": {
@@ -41584,7 +41890,9 @@
     "x": -76.48,
     "y": -295.79
    },
-   "years": "from 2011"
+   "years": "from 2011",
+   "natsapStatus": "former",
+   "natsapNote": "member from 1999, last listed 2016-17"
   },
   {
    "id": "nacole-seldon",
@@ -41797,7 +42105,7 @@
    "regions": [
     "Rite of Passage"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 0,
    "degree": 2,
    "degreeByCategory": {
@@ -41813,6 +42121,8 @@
     "y": 55.72
    },
    "years": "1976-2009",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2001, last listed 2008",
    "otherNames": [
     "New Dominion Wilderness Camp"
    ]
@@ -42183,7 +42493,9 @@
    "board": {
     "x": -139.55,
     "y": 475.51
-   }
+   },
+   "natsapStatus": "former",
+   "natsapNote": "listed 2001"
   },
   {
    "id": "obsidian-trails-outdoor-schools",
@@ -42209,7 +42521,9 @@
    "board": {
     "x": -139.55,
     "y": 499.04
-   }
+   },
+   "natsapStatus": "former",
+   "natsapNote": "listed 2001"
   },
   {
    "id": "olympus-academy",
@@ -43467,7 +43781,9 @@
     "x": 885.39,
     "y": 209.98
    },
-   "years": "1994-2009"
+   "years": "1994-2009",
+   "natsapStatus": "former",
+   "natsapNote": "member from 1999, last listed 2009"
   },
   {
    "id": "ridgeview-group-home",
@@ -44808,7 +45124,9 @@
     "x": 472,
     "y": 186.05
    },
-   "years": "2000-2023"
+   "years": "2000-2023",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2002, last listed 2020-21"
   },
   {
    "id": "sebastiaan-zuidweg",
@@ -44932,7 +45250,7 @@
    "regions": [
     "Rite of Passage"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 0,
    "degree": 2,
    "degreeByCategory": {
@@ -44947,6 +45265,8 @@
     "y": 59.11
    },
    "years": "1990-2010",
+   "natsapStatus": "former",
+   "natsapNote": "listed 2001",
    "otherNames": [
     "Sequel TSI North Carolina"
    ]
@@ -46370,7 +46690,9 @@
     "x": 362.54,
     "y": 115.45
    },
-   "years": "2011-2025"
+   "years": "2011-2025",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2017, last listed 2020-21"
   },
   {
    "id": "tammy-behrmann",
@@ -46411,7 +46733,7 @@
    "regions": [
     "YSI"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 0,
    "degree": 2,
    "degreeByCategory": {
@@ -46425,7 +46747,9 @@
     "x": -517.48,
     "y": -282.44
    },
-   "years": "until 2010"
+   "years": "until 2010",
+   "natsapStatus": "former",
+   "natsapNote": "listed 2001"
   },
   {
    "id": "tampa-behavioral-health",
@@ -46660,7 +46984,7 @@
    "regions": [
     "Teen Challenge"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 30100,
    "degree": 2,
    "degreeByCategory": {
@@ -46674,7 +46998,9 @@
     "x": -726.61,
     "y": -631.18
    },
-   "years": "until 1995"
+   "years": "until 1995",
+   "natsapStatus": "current",
+   "natsapNote": "member since 2005; still listed on natsap.org in September 2026"
   },
   {
    "id": "teen-challenge-vero-beach",
@@ -46861,7 +47187,9 @@
     "x": -782.95,
     "y": 49.04
    },
-   "years": "from 2022"
+   "years": "from 2022",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2005, last listed 2007"
   },
   {
    "id": "three-springs-new-beginning",
@@ -46925,7 +47253,7 @@
    "regions": [
     "Rite of Passage"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 0,
    "degree": 2,
    "degreeByCategory": {
@@ -46939,7 +47267,9 @@
     "x": -780.07,
     "y": -119.81
    },
-   "years": "1990-2010"
+   "years": "1990-2010",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2005, last listed 2007"
   },
   {
    "id": "three-springs-of-marion",
@@ -47854,7 +48184,9 @@
     "x": 310.56,
     "y": 119.92
    },
-   "years": "until 2001"
+   "years": "until 2001",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2002, last listed 2020-21"
   },
   {
    "id": "wellspring-academies",
@@ -47866,7 +48198,7 @@
    "regions": [
     "Aspen"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 0,
    "degree": 2,
    "degreeByCategory": {
@@ -47880,7 +48212,9 @@
     "x": 532.75,
     "y": 294.49
    },
-   "years": "2004-2014"
+   "years": "2004-2014",
+   "natsapStatus": "former",
+   "natsapNote": "listed as Academy of the Sierras; member from 2004, last listed 2007"
   },
   {
    "id": "wendy-rogers",
@@ -49171,7 +49505,7 @@
    "regions": [
     "YSI"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 25020,
    "degree": 1,
    "degreeByCategory": {
@@ -49185,7 +49519,9 @@
     "x": -611.55,
     "y": -330.41
    },
-   "years": "2012-2021"
+   "years": "2012-2021",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2012, last listed 2020-21"
   },
   {
    "id": "athenas-circle-of-providence",
@@ -49682,7 +50018,7 @@
    "regions": [
     "CERTS"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 25020,
    "degree": 1,
    "degreeByCategory": {
@@ -49696,7 +50032,9 @@
     "x": -749.41,
     "y": 331.77
    },
-   "years": "from 1989"
+   "years": "from 1989",
+   "natsapStatus": "former",
+   "natsapNote": "listed as Birdseye Boys Ranch; member from 2001, last listed 2009"
   },
   {
    "id": "bledsoe-youth-academy",
@@ -49926,7 +50264,9 @@
     "x": 472,
     "y": 175.7
    },
-   "years": "2000-2023"
+   "years": "2000-2023",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2002, last listed 2020-21"
   },
   {
    "id": "bremwood-childrens-home",
@@ -50778,7 +51118,7 @@
    "regions": [
     "HOPE Group"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 0,
    "degree": 1,
    "degreeByCategory": {
@@ -50792,7 +51132,9 @@
     "x": -417.24,
     "y": 374.48
    },
-   "years": "from 2005"
+   "years": "from 2005",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2006, last listed 2020-21"
   },
   {
    "id": "chilanko-lodge",
@@ -52094,7 +52436,7 @@
    "regions": [
     "Asst. (south)"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 36964,
    "degree": 1,
    "degreeByCategory": {
@@ -52108,7 +52450,9 @@
     "x": 23.36,
     "y": 373.97
    },
-   "years": "from 2011"
+   "years": "from 2011",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2011, last listed 2012-13"
   },
   {
    "id": "everglades-youth-academy",
@@ -52802,7 +53146,9 @@
     "x": -494.4,
     "y": 430.31
    },
-   "years": "from 2014"
+   "years": "from 2014",
+   "natsapStatus": "current",
+   "natsapNote": "member since 2016; still listed on natsap.org in September 2026"
   },
   {
    "id": "hays-county-juvenile-board",
@@ -53149,7 +53495,7 @@
    "regions": [
     "HOPE Group"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 0,
    "degree": 1,
    "degreeByCategory": {
@@ -53163,7 +53509,9 @@
     "x": -472.96,
     "y": 433.7
    },
-   "years": "from 2014"
+   "years": "from 2014",
+   "natsapStatus": "current",
+   "natsapNote": "member since 2016; still listed on natsap.org in September 2026"
   },
   {
    "id": "intermountain-childrens-home-and-services",
@@ -54124,7 +54472,7 @@
    "regions": [
     "Unframed"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 0,
    "degree": 1,
    "degreeByCategory": {
@@ -54137,7 +54485,9 @@
    "board": {
     "x": -974.43,
     "y": -535.92
-   }
+   },
+   "natsapStatus": "former",
+   "natsapNote": "listed as Little Keswick School; member from 2007, last listed 2020-21"
   },
   {
    "id": "kids-of-north-new-jersey",
@@ -55390,7 +55740,9 @@
     "x": -127.56,
     "y": -290.98
    },
-   "years": "1990-2008"
+   "years": "1990-2008",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2001, last listed 2008"
   },
   {
    "id": "mohican-juvenile-correctional-facility",
@@ -55534,7 +55886,7 @@
    "regions": [
     "Unframed"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 0,
    "degree": 1,
    "degreeByCategory": {
@@ -55548,7 +55900,9 @@
     "x": -937.1,
     "y": -535.92
    },
-   "years": "until 1992"
+   "years": "until 1992",
+   "natsapStatus": "former",
+   "natsapNote": "listed as Mount Carmel Youth Ranch; member from 2009, last listed 2011"
   },
   {
    "id": "mount-helix-rtc",
@@ -55764,7 +56118,7 @@
    "regions": [
     "Rite of Passage"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 0,
    "degree": 1,
    "degreeByCategory": {
@@ -55779,6 +56133,8 @@
     "y": 52.32
    },
    "years": "1981-2008",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2001, last listed 2007",
    "otherNames": [
     "Three Springs New Dominion Maryland"
    ]
@@ -55898,7 +56254,7 @@
    "regions": [
     "Embark"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 25020,
    "degree": 1,
    "degreeByCategory": {
@@ -55912,7 +56268,9 @@
     "x": 1000,
     "y": 71.73
    },
-   "years": "from 2005"
+   "years": "from 2005",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2007, last listed 2020-21"
   },
   {
    "id": "newport-academy-port-townsend",
@@ -55924,7 +56282,7 @@
    "regions": [
     "Aspen"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 0,
    "degree": 1,
    "degreeByCategory": {
@@ -55937,7 +56295,9 @@
    "board": {
     "x": 485.12,
     "y": 266.09
-   }
+   },
+   "natsapStatus": "former",
+   "natsapNote": "listed as Gray Wolf Ranch; member from 2000, last listed 2015-16"
   },
   {
    "id": "next-step-youth-transport-services",
@@ -57731,7 +58091,9 @@
     "x": 867.69,
     "y": 131.8
    },
-   "years": "2001-2020"
+   "years": "2001-2020",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2001, last listed 2008"
   },
   {
    "id": "san-juan-wilderness-therapy",
@@ -58006,7 +58368,7 @@
    "regions": [
     "Unframed"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 0,
    "degree": 1,
    "degreeByCategory": {
@@ -58019,7 +58381,9 @@
    "board": {
     "x": -984.61,
     "y": -525.74
-   }
+   },
+   "natsapStatus": "former",
+   "natsapNote": "listed 2001"
   },
   {
    "id": "shelby-county-youth-justice-and-educational-center",
@@ -59262,7 +59626,9 @@
     "x": -227.46,
     "y": -611.16
    },
-   "years": "1985-2022"
+   "years": "1985-2022",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2004, last listed 2008"
   },
   {
    "id": "the-jones-school-home-for-friendless-children",
@@ -59442,7 +59808,9 @@
     "x": -731.36,
     "y": 34.45
    },
-   "years": "from 1993"
+   "years": "from 1993",
+   "natsapStatus": "former",
+   "natsapNote": "member from 2003, last listed 2005"
   },
   {
    "id": "three-springs-of-st-johns",
@@ -59611,7 +59979,7 @@
    "regions": [
     "WWASPS"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 25020,
    "degree": 1,
    "degreeByCategory": {
@@ -59625,7 +59993,9 @@
     "x": -255.06,
     "y": -777.41
    },
-   "years": "2005-2011"
+   "years": "2005-2011",
+   "natsapStatus": "former",
+   "natsapNote": "listed 2008"
   },
   {
    "id": "tobinworld",
@@ -59663,7 +60033,7 @@
    "regions": [
     "Unframed"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 0,
    "degree": 1,
    "degreeByCategory": {
@@ -59677,6 +60047,8 @@
     "x": -940.49,
     "y": -535.92
    },
+   "natsapStatus": "former",
+   "natsapNote": "listed as Monarch Center for Family Healing; member from 2006, last listed 2009",
    "formerNames": [
     "Trailside School"
    ]
@@ -59691,7 +60063,7 @@
    "regions": [
     "Unframed"
    ],
-   "natsap": false,
+   "natsap": true,
    "importance": 0,
    "degree": 1,
    "degreeByCategory": {
@@ -59705,7 +60077,9 @@
     "x": -988.01,
     "y": -532.53
    },
-   "years": "from 1992"
+   "years": "from 1992",
+   "natsapStatus": "former",
+   "natsapNote": "listed as Mount Carmel Youth Ranch; member from 2009, last listed 2011"
   },
   {
    "id": "trinity-hunt-partners",
@@ -59914,7 +60288,9 @@
     "x": -453.33,
     "y": 383.75
    },
-   "years": "1964-2025"
+   "years": "1964-2025",
+   "natsapStatus": "former",
+   "natsapNote": "listed as Utah Boys Ranch; member from 2004, last listed 2005"
   },
   {
    "id": "valley-view-school",
@@ -59940,7 +60316,9 @@
     "x": 482.63,
     "y": -89.77
    },
-   "years": "from 1970"
+   "years": "from 1970",
+   "natsapStatus": "current",
+   "natsapNote": "member since 2002; still listed on natsap.org in September 2026"
   },
   {
    "id": "vanalden-rtc",
