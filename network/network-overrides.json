@@ -196,6 +196,7 @@
     }
   },
   "facilities": {
+    "Camp O'Neal": 9851,
     "Journey Home": null,
     "Hastings Youth Academy": 100694,
     "Lakeside Academy": 100098,
@@ -3884,6 +3885,17 @@
       "near": "Teen Challenge",
       "status": "open",
       "source": "KOP company links (Teen Challenge, company 22), item 29, 2026-11-04 (KOP record #901016)"
+    },
+    {
+      "name": "Camp O'Neal",
+      "kind": "facility",
+      "aliases": [
+        "Camp O’Neal"
+      ],
+      "network": "Eckerd",
+      "near": "Crater Lake School",
+      "status": "closed",
+      "source": "KOP record #9851; UPI, Times-Standard (Eureka), 1990-03-17: https://newspaperarchive.com/eureka-times-standard-mar-17-1990-p-5/"
     }
   ],
   "lines": [
@@ -6991,6 +7003,13 @@
       "relationship": "operator",
       "category": "corporate",
       "source": "KOP company links (Teen Challenge, company 22), item 29, 2026-11-04"
+    },
+    {
+      "from": "Bobbi Trott Christensen",
+      "to": "Camp O'Neal",
+      "relationship": "executive director",
+      "category": "leadership",
+      "source": "Review-Herald, February 1990: https://mtnmouse.com/sar_history_archive/article19900219convict_lake.html; that Trott is Christensen: The Bulletin, 2004-01-01: https://bendbulletin.com/2004/01/01/crater-lake-school-throwing-in-the-towel/"
     }
   ],  "views": {
     "historical": {
