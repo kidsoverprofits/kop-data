@@ -3,11 +3,11 @@
   "sourceHash": "d5cc2de04d88",
   "facilitySource": "facilities_v2",
   "counts": {
-   "nodes": 2152,
-   "edges": 4209,
-   "facilityMatches": 740,
-   "withYears": 516,
-   "withDeaths": 39,
+   "nodes": 2153,
+   "edges": 4210,
+   "facilityMatches": 741,
+   "withYears": 517,
+   "withDeaths": 40,
    "adult": 16,
    "natsap": 258,
    "natsapCurrent": 52,
@@ -17,11 +17,11 @@
    "staffMovementEdges": 8,
    "staffListEdges": 525,
    "relationEdges": 0,
-   "citedEdges": 981,
+   "citedEdges": 982,
    "addedPeople": 827,
    "withPersonId": 1145,
    "kind_person": 1148,
-   "kind_facility": 865,
+   "kind_facility": 866,
    "kind_parent": 86,
    "kind_association": 13,
    "kind_government": 14,
@@ -34,7 +34,7 @@
    "edge_survivor": 6,
    "edge_referral": 12,
    "edge_board": 36,
-   "edge_leadership": 829,
+   "edge_leadership": 830,
    "edge_clinical": 282,
    "edge_admissions": 94,
    "edge_staff": 1764,
@@ -18234,6 +18234,35 @@
    "personId": 873
   },
   {
+   "id": "bobbi-trott-christensen",
+   "name": "Bobbi Trott Christensen",
+   "aliases": [
+    "Bobbi Christensen"
+   ],
+   "kind": "person",
+   "status": "",
+   "chain": "",
+   "regions": [
+    "Eckerd"
+   ],
+   "natsap": false,
+   "importance": 17142,
+   "degree": 3,
+   "degreeByCategory": {
+    "board": 1,
+    "leadership": 2
+   },
+   "facilityId": null,
+   "uniqueName": null,
+   "dates": "",
+   "isolated": false,
+   "board": {
+    "x": -133.67,
+    "y": -278.43
+   },
+   "personId": 1998
+  },
+  {
    "id": "bobbie-jensen",
    "name": "Bobbie Jensen",
    "aliases": [],
@@ -29043,35 +29072,6 @@
     "x": -974.43,
     "y": -556.28
    }
-  },
-  {
-   "id": "bobbi-trott-christensen",
-   "name": "Bobbi Trott Christensen",
-   "aliases": [
-    "Bobbi Christensen"
-   ],
-   "kind": "person",
-   "status": "",
-   "chain": "",
-   "regions": [
-    "Eckerd"
-   ],
-   "natsap": false,
-   "importance": 17142,
-   "degree": 2,
-   "degreeByCategory": {
-    "board": 1,
-    "leadership": 1
-   },
-   "facilityId": null,
-   "uniqueName": null,
-   "dates": "",
-   "isolated": false,
-   "board": {
-    "x": -133.67,
-    "y": -278.43
-   },
-   "personId": 1998
   },
   {
    "id": "boise-girls-academy",
@@ -50766,6 +50766,35 @@
     "x": -977.83,
     "y": -552.89
    }
+  },
+  {
+   "id": "camp-oneal",
+   "name": "Camp O'Neal",
+   "aliases": [
+    "Camp O’Neal"
+   ],
+   "kind": "facility",
+   "status": "closed",
+   "chain": "",
+   "regions": [
+    "Eckerd"
+   ],
+   "natsap": false,
+   "importance": 0,
+   "degree": 1,
+   "degreeByCategory": {
+    "leadership": 1
+   },
+   "facilityId": 9851,
+   "uniqueName": null,
+   "dates": "",
+   "isolated": false,
+   "board": {
+    "x": -75.01,
+    "y": -316.61
+   },
+   "years": "until 1990",
+   "deaths": 3
   },
   {
    "id": "camp-sand-hills",
@@ -84386,6 +84415,21 @@
    "crossesChain": false,
    "crossesRegion": false,
    "cite": "KOP company links (Teen Challenge, company 22), item 29, 2026-11-04",
+   "added": true
+  },
+  {
+   "id": "e1724",
+   "source": "bobbi-trott-christensen",
+   "target": "camp-oneal",
+   "category": "leadership",
+   "roles": [
+    "executive director"
+   ],
+   "raw": "executive director",
+   "direction": "none",
+   "crossesChain": false,
+   "crossesRegion": false,
+   "cite": "Review-Herald, February 1990: https://mtnmouse.com/sar_history_archive/article19900219convict_lake.html; that Trott is Christensen: The Bulletin, 2004-01-01: https://bendbulletin.com/2004/01/01/crater-lake-school-throwing-in-the-towel/",
    "added": true
   },
   {

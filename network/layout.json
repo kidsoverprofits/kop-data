@@ -2,8 +2,8 @@
   "meta": {
     "sourceHash": "d5cc2de04d88",
     "ticks": 300,
-    "nodes": 2152,
-    "simulated": 2149,
+    "nodes": 2153,
+    "simulated": 2150,
     "isolated": 3,
     "extent": {
       "minX": -2035.8,
@@ -3048,6 +3048,11 @@
       "y": -1223.6,
       "r": 4
     },
+    "bobbi-trott-christensen": {
+      "x": 293.2,
+      "y": -53.6,
+      "r": 13.8
+    },
     "bobbie-jensen": {
       "x": -626.4,
       "y": -311.6,
@@ -4932,11 +4937,6 @@
       "x": -1745.7,
       "y": -1211.4,
       "r": 4
-    },
-    "bobbi-trott-christensen": {
-      "x": 293.2,
-      "y": -53.6,
-      "r": 13.8
     },
     "boise-girls-academy": {
       "x": -1407.1,
@@ -8771,6 +8771,11 @@
     "camp-e-ten-etu": {
       "x": -1849.7,
       "y": -1076.5,
+      "r": 4
+    },
+    "camp-oneal": {
+      "x": 307,
+      "y": -180.6,
       "r": 4
     },
     "camp-sand-hills": {
