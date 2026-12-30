@@ -2,8 +2,8 @@
   "meta": {
     "sourceHash": "d5cc2de04d88",
     "ticks": 300,
-    "nodes": 2153,
-    "simulated": 2150,
+    "nodes": 2154,
+    "simulated": 2151,
     "isolated": 3,
     "extent": {
       "minX": -2035.8,
@@ -3233,6 +3233,11 @@
       "y": -985.5,
       "r": 14.2
     },
+    "crater-lake-school": {
+      "x": 349.8,
+      "y": -32,
+      "r": 14.2
+    },
     "crisp-county-youth-development-center": {
       "x": -1183.3,
       "y": -215.1,
@@ -5332,11 +5337,6 @@
       "x": 144.1,
       "y": 518.3,
       "r": 14.5
-    },
-    "crater-lake-school": {
-      "x": 349.8,
-      "y": -32,
-      "r": 14.2
     },
     "cross-christian-academy": {
       "x": -1465.4,
@@ -7496,6 +7496,11 @@
     "richard-y-moody": {
       "x": 777.9,
       "y": 144.6,
+      "r": 4
+    },
+    "rick-snyder": {
+      "x": 107.9,
+      "y": -134.6,
       "r": 4
     },
     "ridge-creek-school": {
